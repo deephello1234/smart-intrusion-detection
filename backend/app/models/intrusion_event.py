@@ -11,7 +11,7 @@ class IntrusionEvent(Base):
     __tablename__ = "intrusion_events"
 
     id = Column(Integer, primary_key=True, index=True)
-
+    camera_name = Column(String)
     image_path = Column(String)
 
     video_path = Column(String)
